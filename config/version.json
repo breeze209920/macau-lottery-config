@@ -1,7 +1,7 @@
 {
     "version":  "7.7.0.3",
-    "downloadUrl":  "https://github.com/breeze209920/macau-lottery-config/releases/download/v7.7.0.3/JiaYiChartAnalysis-v7.7.0.3-setup-B3.zip",
-    "releaseNotes":  "- [新功能] 升级前自动备份用户数据：更新时先把 Data（预测历史/开奖库）与 config 下的用户设置、门户凭据、战绩、追踪、限额文件备份到 %LocalAppData%\\JiayiAI\\UpgradeBackup\\时间戳，仅保留最近 3 份；升级异常可据此手动恢复。\n- [修复] 更新升级保留用户数据：升级时保留 Data 与 config 下用户文件，只覆盖程序文件（改用 robocopy 稳定排除）。\n- [修复] 开奖采集与回测跨彩种错配：新澳（CBMACHK）与老澳（CBMOLHK）同期号曾被归一为同一条记录，导致新澳回测显示老澳开奖号码。已按「彩种 + 期号」隔离，回测对齐本彩种真实开奖。\n- [修复] 「聚合推荐历史 / 回测」列表按当前彩种过滤，彩种名称按期号自动识别，不再跨彩种混显。\n- [修复] 增加跨彩种回填拦截：开奖来源彩种与历史记录彩种不一致时拒绝写入。\n- [改进] 启动时自动迁移旧历史数据为「彩种|期号」键并补齐彩种字段。",
+    "downloadUrl":  "https://github.com/breeze209920/macau-lottery-config/releases/download/v7.7.0.3/JiaYiChartAnalysis-v7.7.0.3-setup-B4.zip",
+    "releaseNotes":  "- [修复] 自动更新下载失败时进度窗可直接关闭（右上角 X / ESC / 关闭按钮均可），不再卡住；失败不再弹出嵌套提示框。\n- [新功能] 启动自愈：若升级或异常导致 Data 缺失，启动时自动从最近一次升级前备份恢复用户数据（只补缺失，不覆盖）。\n- [新功能] 升级前自动备份用户数据到 %LocalAppData%\\JiayiAI\\UpgradeBackup\\时间戳，仅保留最近 3 份。\n- [修复] 更新升级保留用户数据：只覆盖程序文件，保留 Data 与 config 下用户设置/凭据/战绩/追踪。\n- [修复] 开奖采集与回测跨彩种错配：新澳与老澳同期号已按「彩种+期号」隔离，回测对齐本彩种真实开奖。",
     "forceUpdate":  false,
     "minimumVersion":  "7.6.0.0",
     "checksum":  "",
