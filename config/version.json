@@ -1,9 +1,9 @@
 {
-    "version":  "7.7.0.2",
-    "downloadUrl":  "https://github.com/breeze209920/macau-lottery-config/releases/download/v7.7.0.2/JiaYiChartAnalysis-v7.7.0.2-setup.zip",
-    "releaseNotes":  "- [修复] 客户端心跳上报改为 HttpClient 优先、curl 兜底，跨局域网/跨公网用户不再依赖本机 curl 环境\n- [改进] 心跳首次失败自动快速重试（15s、30s），弱网或代理环境更容易成功\n- [改进] 心跳读写失败会记录 HTTP 状态码，便于远程排查 401/403/404\n- [改进] 注册机心跳轮询同样改为 HttpClient 优先，并显式启用 TLS 1.2\n- [说明] 不在同一局域网的用户升级到本版本后，心跳经公网 GitHub 上报，注册机可远程看到在线状态",
+    "version":  "7.7.0.3",
+    "downloadUrl":  "https://github.com/breeze209920/macau-lottery-config/releases/download/v7.7.0.3/JiaYiChartAnalysis-v7.7.0.3-setup.zip",
+    "releaseNotes":  "- [修复] 开奖采集与回测跨彩种错配：新澳（CBMACHK）与老澳（CBMOLHK）同一期号（如 2026-333）此前被归一化为同一条历史记录，导致新澳回测显示的是老澳开奖号码。现已按「彩种 + 期号」隔离，回测严格对齐本彩种真实开奖。\n- [修复] 「聚合推荐历史 / 回测」列表按当前彩种过滤，彩种名称按期号自动识别，不再把某一彩种的记录套上其它彩种名称，也不再跨彩种混显。\n- [修复] 增加跨彩种回填拦截：当开奖来源彩种与历史记录彩种不一致时拒绝写入，防止开奖结果再次串到其它彩种。\n- [改进] 启动时自动迁移旧历史数据：把旧版纯期号键重键为「彩种|期号」并补齐彩种字段，无需手动清理历史文件。\n- [改进] 移动端共享核心库同步修复同源的彩种错配问题。\n- [改进] 开奖数据校验：按彩种逐期核对本地开奖与新/老澳等结果，确保回测开奖与展示一致。",
     "forceUpdate":  false,
     "minimumVersion":  "7.6.0.0",
     "checksum":  "",
-    "publishedAt":  "2026-11-27"
+    "publishedAt":  "2026-12-01"
 }
