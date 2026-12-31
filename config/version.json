@@ -1,9 +1,9 @@
 ﻿{
-    "version":  "7.7.0.9",
-    "downloadUrl":  "https://github.com/breeze209920/macau-lottery-config/releases/download/v7.7.0.9/JiaYiChartAnalysis-v7.7.0.9-setup.zip",
-    "releaseNotes":  "- [修复] 检查更新误报“当前已是最新版本”：GitHub 匿名 API 限流返回 403 时，错误 JSON 曾被当作正常响应解析，线上版本为空仍提示已是最新；现在错误响应一律判定为检查失败，并明确提示“无法获取最新版本信息”。\n- [修复] curl 备用通道未检测 HTTP 状态码的问题：命令行抓取改为失败即报错（-f），不再把 403/404 错误页当有效内容返回。\n- [新增] 检查更新多通道回退：主通道（GitHub Contents API）失败后依次尝试 Release 资产、jsDelivr CDN 与 raw.githubusercontent.com，任一通道拿到合法版本清单即可完成检查。\n- [加固] 版本清单严格校验：必须包含可解析的 version 字段才视为有效；线上版本为空时一律按检查失败处理，并记录各通道失败原因与响应摘要。\n- [改进] 手动检查更新日志补充命中通道与来源地址，便于排查网络与限流问题。",
+    "version":  "7.7.1.0",
+    "downloadUrl":  "https://github.com/breeze209920/macau-lottery-config/releases/download/v7.7.1.0/JiaYiChartAnalysis-v7.7.1.0-setup.zip",
+    "releaseNotes":  "- [修复] 检查更新误报“当前已是最新版本”：GitHub 匿名 API 限流返回 403 时，错误 JSON 曾被当作正常响应解析，线上版本为空仍提示已是最新；现在错误响应一律判定为检查失败，并明确提示“无法获取最新版本信息”。\n- [修复] curl 备用通道未检测 HTTP 状态码的问题：命令行抓取改为失败即报错（-f），不再把 403/404 错误页当有效内容返回。\n- [新增] 检查更新多通道并发探测：同时请求 Contents API、Release 资产、jsDelivr（分支与版本标签）与 raw.githubusercontent.com，在有效清单中取版本最高者，避免 CDN 旧缓存掩盖新版本。\n- [加固] 版本清单严格校验：必须包含可解析的 version 字段才视为有效；线上版本为空时一律按检查失败处理，并记录各通道失败原因与响应摘要。\n- [改进] 手动检查更新日志补充每个通道的结果与最终采用通道，便于排查网络与限流问题。",
     "forceUpdate":  false,
     "minimumVersion":  "7.6.0.0",
-    "checksum":  "0f2111b7410b5b2e520e62e89a640f9f25d7f61384d94035b5f94c2ad2c65994",
+    "checksum":  "185f96a55d75482383d48f39f3405a1f2462ab05ec6429c775583ec2d20ec08d",
     "publishedAt":  "2027-01-01"
 }
