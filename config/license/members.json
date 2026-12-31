@@ -1,0 +1,48 @@
+{
+  "_schema": "甲乙分析 授权会员数据 v1",
+  "_updatedAtUtc": "2026-12-31T16:43:06.0518222Z",
+  "members": {
+    "E2DCFBF5F9157C5365CCC9126F225DD43A5623EAFEC48C2D55175A7EEF4B10A5": {
+      "machineCode": "E2DCFBF5F9157C5365CCC9126F225DD43A5623EAFEC48C2D55175A7EEF4B10A5",
+      "licenseId": "e80f4323-c9e8-4b04-b97c-88d632855b22",
+      "userName": "云端激活用户",
+      "contact": "No Contact",
+      "licenseType": "Professional",
+      "permissions": 255,
+      "maxSessions": 1,
+      "maxMachines": 1,
+      "isPermanent": false,
+      "expirationDate": "2027-12-31T23:36:02.4574495+08:00",
+      "revoked": false,
+      "revokedReason": "",
+      "remark": "LLL",
+      "appCode": "JYAI",
+      "registrationCode": "09CB9-146E6-6A5A0-7FE1A-23E28",
+      "signedLicense": "eyJJZCI6ImU4MGY0MzIzLWM5ZTgtNGIwNC1iOTdjLTg4ZDYzMjg1NWIyMiIsIkxpY2Vuc2VJZCI6ImU4MGY0MzIzLWM5ZTgtNGIwNC1iOTdjLTg4ZDYzMjg1NWIyMiIsIlR5cGUiOjIsIlVzZXJOYW1lIjoi5LqR56uv5r+A5rS755So5oi3IiwiRW1haWwiOiJObyBDb250YWN0IiwiQ3JlYXRlRGF0ZSI6IjIwMjYtMTItMzFUMjM6MzY6MDIuNDYzMDcyNCswODowMCIsIklzc3VlRGF0ZSI6IjIwMjYtMTItMzFUMjM6MzY6MDIuNDYzMDcyNCswODowMCIsIkV4cGlyYXRpb25EYXRlIjoiMjAyNy0xMi0zMVQyMzozNjowMi40NTc0NDk1KzA4OjAwIiwiSXNQZXJtYW5lbnQiOmZhbHNlLCJQZXJtaXNzaW9ucyI6MjU1LCJNYWNoaW5lRmluZ2VycHJpbnQiOiJFMkRDRkJGNUY5MTU3QzUzNjVDQ0M5MTI2RjIyNURENDNBNTYyM0VBRkVDNDhDMkQ1NTE3NUE3RUVGNEIxMEE1IiwiQm91bmRNYWNoaW5lRmluZ2VycHJpbnRzTGlzdCI6W10sIlJlZ2lzdHJhdGlvbkNvZGUiOiIwOUNCOS0xNDZFNi02QTVBMC03RkUxQS0yM0UyOCIsIklzQWN0aXZhdGVkIjpmYWxzZSwiQWN0aXZhdGlvbkRhdGUiOiIwMDAxLTAxLTAxVDAwOjAwOjAwIiwiTGFzdFZhbGlkYXRpb25UaW1lIjoiMDAwMS0wMS0wMVQwMDowMDowMCIsIlNpZ25hdHVyZSI6IkM1YVNVU3pEbEoxNHV4THloUWlqVUFkWU1FZkZ2YmYvb2d0SlRJNVpxVG9ScWxVSnFnSFFENlFmODBDaHR5VGNNM2lSU0lremkvSSsxcEk3RmdOWXpqQ0x3clJRQzhrSnRXSkdDM3k1RTlhZHJXTWk4NDg5Q1pORG1yWUUzejZMY3gyK2dQRnJVaHJkQlNsNlRBKzNMNU9pczJyMW4rVndYZ0pKNHJkaTNHNEJmZlpYSFhSVUF0aWs5bzROSkxhZjUwUEZFVCtodHJ4aXJ4alc5cmlyYURCMkc5c2E4cHErd1JFdjlGc1l6NkhjMWdNVWRWUHp6UjBKMk0raHAxOWlQdVZmUlB5MHFKTEY3bUlmVDNmVnF5bi9XM3FwNVZiL3YrQVI1dGNDblR3Z1FGYTB2bklLalJYWEFJYXdWQ2x0UlUydkRINTFwZGc0bjdQbGhUUFo0UT09IiwiU29mdHdhcmVWZXJzaW9uIjoiNy4yIiwiTWF4TWFjaGluZXMiOjEsIk1heFNlc3Npb25zIjoxLCJSZW1hcmsiOiJMTEwiLCJSZXZva2VkIjpmYWxzZSwiQm91bmRNYWNoaW5lRmluZ2VycHJpbnRzIjpbXSwiSXNSZXZva2VkIjpmYWxzZSwiSXNFeHBpcmVkIjpmYWxzZSwiTWF4TWFjaGluZUNvdW50IjoxLCJMYXN0VmFsaWRhdGlvbkRhdGUiOiIwMDAxLTAxLTAxVDAwOjAwOjAwIn0=",
+      "updatedAtUtc": "2026-12-31T15:36:02.5124312Z",
+      "updatedBy": "ModernRegCodeGenerator",
+      "source": "ModernRegCodeGenerator"
+    },
+    "90A772769C8B4B590BC2F529DA78E09E3EF6D46DBE940CF70B9956FFB497D236": {
+      "machineCode": "90A772769C8B4B590BC2F529DA78E09E3EF6D46DBE940CF70B9956FFB497D236",
+      "licenseId": "f6eda9fe-3690-454d-bda7-9c74f0fbcc2a",
+      "userName": "",
+      "contact": "",
+      "licenseType": "Professional",
+      "permissions": 1,
+      "maxSessions": 1,
+      "maxMachines": 1,
+      "isPermanent": false,
+      "expirationDate": "2028-01-01T00:09:15.9195238+08:00",
+      "revoked": false,
+      "revokedReason": "",
+      "remark": "",
+      "appCode": "JYAI",
+      "registrationCode": "",
+      "signedLicense": "",
+      "updatedAtUtc": "2026-12-31T16:09:15.9366417Z",
+      "updatedBy": "ModernRegCodeGenerator",
+      "source": "ModernRegCodeGenerator"
+    }
+  }
+}
