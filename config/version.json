@@ -1,9 +1,9 @@
-{
-    "version":  "7.7.0.7",
-    "downloadUrl":  "https://github.com/breeze209920/macau-lottery-config/releases/download/v7.7.0.7/JiaYiChartAnalysis-v7.7.0.7-setup.zip",
-    "releaseNotes":  "- [优化] 运行卡顿专项治理：推荐源性能统计改为按彩种缓存并单次遍历建索引，取消每张卡片重复复制、排序全量历史。\n- [优化] 预测历史写盘改为 400ms 合并落盘并用版本号驱动下游缓存失效，减少高频全量 JSON 序列化与文件替换。\n- [优化] 聚合推荐统计改为 200ms 去抖，事件触发移出锁外，读取时按脏标记补算保证结果一致。\n- [优化] 整点更新加入单飞保护，同一时刻只允许一条更新链路执行，重复触发直接忽略。\n- [优化] 启动授权预同步等待由 6 秒缩短为 1.5 秒，超时后同步继续在后台执行。\n- [优化] 数据更新后延迟 20 秒触发的量子追踪改为异步封送，不再同步阻塞后台线程等待 UI。\n- [改进] 修正每秒 UI 任务耗时口径，只统计同步段，不再把 5 秒延迟等待计入。\n- [改进] 性能汇总指标输出后清零，修复峰值只增不减导致长期显示相同数值的问题。\n- [新增] UI 消息循环卡顿探针：消息滞后超过 200ms 时输出 [UI卡顿] 日志并计入“UI消息循环延迟”指标。\n- [安全] 配置中的明文 GitHub 令牌已移除，改为打包时由环境变量注入；HTTPS 证书校验恢复，不再放过无效证书。\n- [安全] 自动更新新增安装包 SHA-256 完整性校验；远程授权下发改为 RSA 签名验签通过后才生效。\n- [加固] 许可证服务端强制从环境变量读取 JWT 密钥，移除默认测试授权与测试 API Key，并为接口补齐鉴权。\n- [改进] 版本号统一为 7.7.0.7；运行日志不再记录逐键按键与 AI 对话输入全文。",
+﻿{
+    "version":  "7.7.0.8",
+    "downloadUrl":  "https://github.com/breeze209920/macau-lottery-config/releases/download/v7.7.0.8/JiaYiChartAnalysis-v7.7.0.8-setup.zip",
+    "releaseNotes":  "- [修复] 新追踪链路：未开奖期不再被误判为“已回测未中”（修复虚假的 269 ✗ / 1连未中 0%），已误判记录自动撤回为待开；连击统计按最近已评期号倒序计算；智能卡候选、冷却与会话评分口径统一。\n- [修复] 打开讨论组窗口闪退（StackOverflowException）：修复主题静态颜色属性写成自引用导致的无限递归，涉及 ChatGlobalForm、ChatBubbleControl、RichChatBubbleControl、FiveZodiacRuleForm。\n- [优化] 讨论组（聊天）：发送结果三态回填；撤回改走 /api/chat/recall，失败降级为撤回控制消息；轮询游标与去重、本机回声匹配；本地 chat_history.jsonl 持久化；图片/公式/公式文件富消息重新打开后不再退化为纯文本；通知中心在窗体未打开时落盘消息并统计未读；单实例窗口与标题栏通道状态（本地模式/连接中/在线/降级/离线）；搜索与导出支持富消息。\n- [重构] ChatGlobalForm 由单文件 4597 行拆为 8 个部分类文件，抽出 ChatProtocolCodec、ChatSearchExportService、ChatMentionController、ChatSessionService 四个可测服务。\n- [优化] 主题皮肤：新增全局主题兜底（未绑定窗体自动套用主题）；TabControl、GroupBox、ListView、DataGridView、ListBox、RichTextBox 与滚动条统一主题自绘；DateTimePicker、ComboBox、SplitContainer 接入主题。\n- [修复] 主题切换颜色重映射：浅色纯白底与白字同值，浅→深切换时白字被误映射为深底；改为表面/文字双表分别映射。\n- [修复] 聚合推荐历史浅色主题下期号列白字不可见、交替行文字过浅；AI 特肖左栏深色主题对比度不足（改为深浅两套调色板）。\n- [修复] 界面卡顿与死锁隐患：数据仓库同步等待改在线程池线程执行、注册表单激活改异步并防重入、公式数据初始化等待移出 UI 线程、烟花试放延时改异步。\n- [修复] 外部输入容错：12 个文件中由 int.Parse / DateTime.Parse 改为 TryParse（Excel 导入、回测、深度学习训练集、配置读取、期号解析等）；CSV 日期坏行跳过；随机数改用线程安全共享实例。\n- [修复] 自动投注启动防重入与事件订阅幂等；11 处无异常兜底的 async void 补 try/catch；保存开奖结果失败写入日志。\n- [加固] 许可证服务端：API Key 鉴权写入 LastUsedAt，移除从未生效的 SignatureVerificationAttribute，JWT 有效期配置容错；注册机推送重试改为异步退避。\n- [清理] 归档 41 个零引用/废弃历史文件；删除零调用的 AIChatService.GetResponseV2（112 行）及无用变量。\n- [改进] 版本号统一为 7.7.0.8。",
     "forceUpdate":  false,
     "minimumVersion":  "7.6.0.0",
-    "checksum":  "f01766c9116e65b10119d75bed2f1e734b0a405a98447d3bea8a9b92945d15a9",
-    "publishedAt":  "2026-12-31"
+    "checksum":  "1b7061981b18f4b03f9633e13ad5a78e91d6617d649458dc1a31399af3743868",
+    "publishedAt":  "2027-01-01"
 }
