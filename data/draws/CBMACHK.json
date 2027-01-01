@@ -2,7 +2,7 @@
     {
         "issueNumber": "CBMACHK-2027-001",
         "shortIssueNumber": "001",
-        "drawTime": "2027-01-01T21:15:01:00",
+        "drawTime": "2027-01-01T21:15:01",
         "numbers": "19,34,39,27,13,28,43",
         "zodiacs": [
             "鼠",
@@ -17,7 +17,7 @@
     {
         "issueNumber": "CBMACHK-2026-365",
         "shortIssueNumber": "365",
-        "drawTime": "2026-12-31T21:15:01:00",
+        "drawTime": "2026-12-31T21:15:01",
         "numbers": "38,07,35,19,42,36,41",
         "zodiacs": [
             "蛇",
@@ -32,7 +32,7 @@
     {
         "issueNumber": "CBMACHK-2026-364",
         "shortIssueNumber": "364",
-        "drawTime": "2026-12-30T21:30:00:00",
+        "drawTime": "2026-12-30T21:30:00",
         "numbers": "25,41,14,45,05,17,42",
         "zodiacs": [
             "马",
@@ -47,7 +47,7 @@
     {
         "issueNumber": "CBMACHK-2026-363",
         "shortIssueNumber": "363",
-        "drawTime": "2026-12-29T21:30:00:00",
+        "drawTime": "2026-12-29T21:30:00",
         "numbers": "37,40,46,25,01,09,07",
         "zodiacs": [
             "马",
@@ -62,7 +62,7 @@
     {
         "issueNumber": "CBMACHK-2026-362",
         "shortIssueNumber": "362",
-        "drawTime": "2026-12-28T21:30:00:00",
+        "drawTime": "2026-12-28T21:30:00",
         "numbers": "11,22,08,42,03,16,49",
         "zodiacs": [
             "猴",
@@ -77,7 +77,7 @@
     {
         "issueNumber": "CBMACHK-2026-361",
         "shortIssueNumber": "361",
-        "drawTime": "2026-12-27T21:30:00:00",
+        "drawTime": "2026-12-27T21:30:00",
         "numbers": "05,31,24,06,17,12,30",
         "zodiacs": [
             "虎",
@@ -92,7 +92,7 @@
     {
         "issueNumber": "CBMACHK-2026-360",
         "shortIssueNumber": "360",
-        "drawTime": "2026-12-26T21:30:00:00",
+        "drawTime": "2026-12-26T21:30:00",
         "numbers": "07,13,27,14,18,11,17",
         "zodiacs": [
             "鼠",
@@ -107,7 +107,7 @@
     {
         "issueNumber": "CBMACHK-2026-359",
         "shortIssueNumber": "359",
-        "drawTime": "2026-12-25T21:30:00:00",
+        "drawTime": "2026-12-25T21:30:00",
         "numbers": "11,12,46,19,25,30,20",
         "zodiacs": [
             "猴",
@@ -122,7 +122,7 @@
     {
         "issueNumber": "CBMACHK-2026-358",
         "shortIssueNumber": "358",
-        "drawTime": "2026-12-24T21:30:00:00",
+        "drawTime": "2026-12-24T21:30:00",
         "numbers": "23,47,46,20,02,44,11",
         "zodiacs": [
             "猴",
@@ -137,7 +137,7 @@
     {
         "issueNumber": "CBMACHK-2026-357",
         "shortIssueNumber": "357",
-        "drawTime": "2026-12-23T21:30:00:00",
+        "drawTime": "2026-12-23T21:30:00",
         "numbers": "02,24,25,27,14,44,45",
         "zodiacs": [
             "蛇",
@@ -152,7 +152,7 @@
     {
         "issueNumber": "CBMACHK-2026-356",
         "shortIssueNumber": "356",
-        "drawTime": "2026-12-22T21:30:00:00",
+        "drawTime": "2026-12-22T21:30:00",
         "numbers": "39,24,37,26,41,33,40",
         "zodiacs": [
             "龙",
@@ -167,7 +167,7 @@
     {
         "issueNumber": "CBMACHK-2026-355",
         "shortIssueNumber": "355",
-        "drawTime": "2026-12-21T21:30:00:00",
+        "drawTime": "2026-12-21T21:30:00",
         "numbers": "05,12,21,20,42,01,06",
         "zodiacs": [
             "虎",
@@ -182,7 +182,7 @@
     {
         "issueNumber": "CBMACHK-2026-354",
         "shortIssueNumber": "354",
-        "drawTime": "2026-12-20T21:30:00:00",
+        "drawTime": "2026-12-20T21:30:00",
         "numbers": "06,41,02,49,23,45,24",
         "zodiacs": [
             "牛",
@@ -197,7 +197,7 @@
     {
         "issueNumber": "CBMACHK-2026-353",
         "shortIssueNumber": "353",
-        "drawTime": "2026-12-19T21:30:00:00",
+        "drawTime": "2026-12-19T21:30:00",
         "numbers": "34,46,43,16,42,31,21",
         "zodiacs": [
             "鸡",
@@ -212,7 +212,7 @@
     {
         "issueNumber": "CBMACHK-2026-352",
         "shortIssueNumber": "352",
-        "drawTime": "2026-12-18T21:30:00:00",
+        "drawTime": "2026-12-18T21:30:00",
         "numbers": "31,02,23,12,44,17,16",
         "zodiacs": [
             "鼠",
@@ -227,7 +227,7 @@
     {
         "issueNumber": "CBMACHK-2026-351",
         "shortIssueNumber": "351",
-        "drawTime": "2026-12-17T21:30:00:00",
+        "drawTime": "2026-12-17T21:30:00",
         "numbers": "13,05,07,22,06,18,42",
         "zodiacs": [
             "马",
@@ -242,7 +242,7 @@
     {
         "issueNumber": "CBMACHK-2026-350",
         "shortIssueNumber": "350",
-        "drawTime": "2026-12-16T21:30:00:00",
+        "drawTime": "2026-12-16T21:30:00",
         "numbers": "15,39,37,07,23,20,17",
         "zodiacs": [
             "龙",
@@ -257,7 +257,7 @@
     {
         "issueNumber": "CBMACHK-2026-349",
         "shortIssueNumber": "349",
-        "drawTime": "2026-12-15T21:30:00:00",
+        "drawTime": "2026-12-15T21:30:00",
         "numbers": "47,49,33,18,21,31,48",
         "zodiacs": [
             "猴",
@@ -272,7 +272,7 @@
     {
         "issueNumber": "CBMACHK-2026-348",
         "shortIssueNumber": "348",
-        "drawTime": "2026-12-14T21:30:00:00",
+        "drawTime": "2026-12-14T21:30:00",
         "numbers": "43,12,15,31,17,26,23",
         "zodiacs": [
             "鼠",
@@ -287,7 +287,7 @@
     {
         "issueNumber": "CBMACHK-2026-347",
         "shortIssueNumber": "347",
-        "drawTime": "2026-12-13T21:30:00:00",
+        "drawTime": "2026-12-13T21:30:00",
         "numbers": "46,15,49,04,41,32,02",
         "zodiacs": [
             "鸡",
@@ -302,7 +302,7 @@
     {
         "issueNumber": "CBMACHK-2026-346",
         "shortIssueNumber": "346",
-        "drawTime": "2026-12-12T21:30:00:00",
+        "drawTime": "2026-12-12T21:30:00",
         "numbers": "30,15,36,20,05,47,18",
         "zodiacs": [
             "牛",
@@ -317,7 +317,7 @@
     {
         "issueNumber": "CBMACHK-2026-345",
         "shortIssueNumber": "345",
-        "drawTime": "2026-12-11T21:30:00:00",
+        "drawTime": "2026-12-11T21:30:00",
         "numbers": "01,37,23,39,21,30,46",
         "zodiacs": [
             "马",
@@ -332,7 +332,7 @@
     {
         "issueNumber": "CBMACHK-2026-344",
         "shortIssueNumber": "344",
-        "drawTime": "2026-12-10T21:30:00:00",
+        "drawTime": "2026-12-10T21:30:00",
         "numbers": "34,36,38,20,23,40,13",
         "zodiacs": [
             "鸡",
@@ -347,7 +347,7 @@
     {
         "issueNumber": "CBMACHK-2026-343",
         "shortIssueNumber": "343",
-        "drawTime": "2026-12-09T21:30:00:00",
+        "drawTime": "2026-12-09T21:30:00",
         "numbers": "31,10,19,09,45,39,01",
         "zodiacs": [
             "鼠",
@@ -362,7 +362,7 @@
     {
         "issueNumber": "CBMACHK-2026-342",
         "shortIssueNumber": "342",
-        "drawTime": "2026-12-08T21:30:00:00",
+        "drawTime": "2026-12-08T21:30:00",
         "numbers": "14,09,28,05,10,06,12",
         "zodiacs": [
             "蛇",
@@ -377,7 +377,7 @@
     {
         "issueNumber": "CBMACHK-2026-341",
         "shortIssueNumber": "341",
-        "drawTime": "2026-12-07T21:30:00:00",
+        "drawTime": "2026-12-07T21:30:00",
         "numbers": "28,01,43,31,42,10,04",
         "zodiacs": [
             "兔",
@@ -392,7 +392,7 @@
     {
         "issueNumber": "CBMACHK-2026-340",
         "shortIssueNumber": "340",
-        "drawTime": "2026-12-06T21:30:00:00",
+        "drawTime": "2026-12-06T21:30:00",
         "numbers": "24,45,01,26,03,30,27",
         "zodiacs": [
             "羊",
@@ -407,7 +407,7 @@
     {
         "issueNumber": "CBMACHK-2026-339",
         "shortIssueNumber": "339",
-        "drawTime": "2026-12-05T21:30:00:00",
+        "drawTime": "2026-12-05T21:30:00",
         "numbers": "16,03,30,38,24,25,14",
         "zodiacs": [
             "兔",
@@ -422,7 +422,7 @@
     {
         "issueNumber": "CBMACHK-2026-338",
         "shortIssueNumber": "338",
-        "drawTime": "2026-12-04T21:30:00:00",
+        "drawTime": "2026-12-04T21:30:00",
         "numbers": "02,22,19,09,46,40,42",
         "zodiacs": [
             "蛇",
@@ -437,7 +437,7 @@
     {
         "issueNumber": "CBMACHK-2026-337",
         "shortIssueNumber": "337",
-        "drawTime": "2026-12-03T21:30:00:00",
+        "drawTime": "2026-12-03T21:30:00",
         "numbers": "48,03,26,33,25,11,02",
         "zodiacs": [
             "羊",
@@ -452,7 +452,7 @@
     {
         "issueNumber": "CBMACHK-2026-336",
         "shortIssueNumber": "336",
-        "drawTime": "2026-12-02T21:30:00:00",
+        "drawTime": "2026-12-02T21:30:00",
         "numbers": "33,25,17,42,07,46,02",
         "zodiacs": [
             "狗",
@@ -467,7 +467,7 @@
     {
         "issueNumber": "CBMACHK-2026-335",
         "shortIssueNumber": "335",
-        "drawTime": "2026-12-01T21:30:00:00",
+        "drawTime": "2026-12-01T21:30:00",
         "numbers": "12,09,05,10,07,46,22",
         "zodiacs": [
             "羊",
@@ -482,7 +482,7 @@
     {
         "issueNumber": "CBMACHK-2026-334",
         "shortIssueNumber": "334",
-        "drawTime": "2026-11-30T21:30:00:00",
+        "drawTime": "2026-11-30T21:30:00",
         "numbers": "14,28,41,20,45,29,24",
         "zodiacs": [
             "蛇",
@@ -497,7 +497,7 @@
     {
         "issueNumber": "CBMACHK-2026-333",
         "shortIssueNumber": "333",
-        "drawTime": "2026-11-29T21:30:00:00",
+        "drawTime": "2026-11-29T21:30:00",
         "numbers": "08,15,19,33,37,06,43",
         "zodiacs": [
             "猪",
@@ -512,7 +512,7 @@
     {
         "issueNumber": "CBMACHK-2026-332",
         "shortIssueNumber": "332",
-        "drawTime": "2026-11-28T21:30:00:00",
+        "drawTime": "2026-11-28T21:30:00",
         "numbers": "22,07,16,09,35,42,13",
         "zodiacs": [
             "鸡",
@@ -527,7 +527,7 @@
     {
         "issueNumber": "CBMACHK-2026-331",
         "shortIssueNumber": "331",
-        "drawTime": "2026-11-27T21:30:00:00",
+        "drawTime": "2026-11-27T21:30:00",
         "numbers": "27,18,03,47,16,14,13",
         "zodiacs": [
             "龙",
@@ -542,7 +542,7 @@
     {
         "issueNumber": "CBMACHK-2026-330",
         "shortIssueNumber": "330",
-        "drawTime": "2026-11-26T21:30:00:00",
+        "drawTime": "2026-11-26T21:30:00",
         "numbers": "25,35,20,08,30,22,26",
         "zodiacs": [
             "马",
@@ -557,7 +557,7 @@
     {
         "issueNumber": "CBMACHK-2026-329",
         "shortIssueNumber": "329",
-        "drawTime": "2026-11-25T21:30:00:00",
+        "drawTime": "2026-11-25T21:30:00",
         "numbers": "45,06,46,33,31,40,44",
         "zodiacs": [
             "狗",
@@ -572,7 +572,7 @@
     {
         "issueNumber": "CBMACHK-2026-328",
         "shortIssueNumber": "328",
-        "drawTime": "2026-11-24T21:30:00:00",
+        "drawTime": "2026-11-24T21:30:00",
         "numbers": "15,21,31,05,12,47,06",
         "zodiacs": [
             "龙",
@@ -587,7 +587,7 @@
     {
         "issueNumber": "CBMACHK-2026-327",
         "shortIssueNumber": "327",
-        "drawTime": "2026-11-23T21:30:00:00",
+        "drawTime": "2026-11-23T21:30:00",
         "numbers": "21,49,07,41,46,36,45",
         "zodiacs": [
             "狗",
@@ -602,7 +602,7 @@
     {
         "issueNumber": "CBMACHK-2026-326",
         "shortIssueNumber": "326",
-        "drawTime": "2026-11-22T21:30:00:00",
+        "drawTime": "2026-11-22T21:30:00",
         "numbers": "09,16,22,36,05,47,23",
         "zodiacs": [
             "狗",
@@ -617,7 +617,7 @@
     {
         "issueNumber": "CBMACHK-2026-325",
         "shortIssueNumber": "325",
-        "drawTime": "2026-11-21T21:30:00:00",
+        "drawTime": "2026-11-21T21:30:00",
         "numbers": "41,37,10,01,27,17,03",
         "zodiacs": [
             "虎",
@@ -632,7 +632,7 @@
     {
         "issueNumber": "CBMACHK-2026-324",
         "shortIssueNumber": "324",
-        "drawTime": "2026-11-20T21:30:00:00",
+        "drawTime": "2026-11-20T21:30:00",
         "numbers": "19,04,14,12,21,34,43",
         "zodiacs": [
             "鼠",
@@ -647,7 +647,7 @@
     {
         "issueNumber": "CBMACHK-2026-323",
         "shortIssueNumber": "323",
-        "drawTime": "2026-11-19T21:30:00:00",
+        "drawTime": "2026-11-19T21:30:00",
         "numbers": "33,08,02,09,15,41,47",
         "zodiacs": [
             "狗",
@@ -662,7 +662,7 @@
     {
         "issueNumber": "CBMACHK-2026-322",
         "shortIssueNumber": "322",
-        "drawTime": "2026-11-18T21:30:00:00",
+        "drawTime": "2026-11-18T21:30:00",
         "numbers": "47,31,43,17,08,30,07",
         "zodiacs": [
             "猴",
@@ -677,7 +677,7 @@
     {
         "issueNumber": "CBMACHK-2026-321",
         "shortIssueNumber": "321",
-        "drawTime": "2026-11-17T21:30:00:00",
+        "drawTime": "2026-11-17T21:30:00",
         "numbers": "15,45,23,08,47,49,41",
         "zodiacs": [
             "龙",
@@ -692,7 +692,7 @@
     {
         "issueNumber": "CBMACHK-2026-320",
         "shortIssueNumber": "320",
-        "drawTime": "2026-11-16T21:30:00:00",
+        "drawTime": "2026-11-16T21:30:00",
         "numbers": "14,17,32,34,24,46,20",
         "zodiacs": [
             "蛇",
@@ -707,7 +707,7 @@
     {
         "issueNumber": "CBMACHK-2026-319",
         "shortIssueNumber": "319",
-        "drawTime": "2026-11-15T21:30:00:00",
+        "drawTime": "2026-11-15T21:30:00",
         "numbers": "06,03,15,13,25,45,05",
         "zodiacs": [
             "牛",
@@ -722,7 +722,7 @@
     {
         "issueNumber": "CBMACHK-2026-318",
         "shortIssueNumber": "318",
-        "drawTime": "2026-11-14T21:30:00:00",
+        "drawTime": "2026-11-14T21:30:00",
         "numbers": "10,36,02,09,26,37,38",
         "zodiacs": [
             "鸡",
@@ -737,7 +737,7 @@
     {
         "issueNumber": "CBMACHK-2026-317",
         "shortIssueNumber": "317",
-        "drawTime": "2026-11-13T21:30:00:00",
+        "drawTime": "2026-11-13T21:30:00",
         "numbers": "31,49,30,22,43,24,26",
         "zodiacs": [
             "鼠",
@@ -752,7 +752,7 @@
     {
         "issueNumber": "CBMACHK-2026-316",
         "shortIssueNumber": "316",
-        "drawTime": "2026-11-12T21:30:00:00",
+        "drawTime": "2026-11-12T21:30:00",
         "numbers": "14,04,10,46,45,49,03",
         "zodiacs": [
             "蛇",
@@ -767,7 +767,7 @@
     {
         "issueNumber": "CBMACHK-2026-315",
         "shortIssueNumber": "315",
-        "drawTime": "2026-11-11T21:30:00:00",
+        "drawTime": "2026-11-11T21:30:00",
         "numbers": "06,09,25,27,33,22,48",
         "zodiacs": [
             "牛",
@@ -782,7 +782,7 @@
     {
         "issueNumber": "CBMACHK-2026-314",
         "shortIssueNumber": "314",
-        "drawTime": "2026-11-10T21:30:00:00",
+        "drawTime": "2026-11-10T21:30:00",
         "numbers": "13,26,09,37,34,44,31",
         "zodiacs": [
             "马",
@@ -797,7 +797,7 @@
     {
         "issueNumber": "CBMACHK-2026-313",
         "shortIssueNumber": "313",
-        "drawTime": "2026-11-09T21:30:00:00",
+        "drawTime": "2026-11-09T21:30:00",
         "numbers": "33,39,45,15,07,20,43",
         "zodiacs": [
             "狗",
@@ -812,7 +812,7 @@
     {
         "issueNumber": "CBMACHK-2026-312",
         "shortIssueNumber": "312",
-        "drawTime": "2026-11-08T21:30:00:00",
+        "drawTime": "2026-11-08T21:30:00",
         "numbers": "31,46,04,43,32,15,38",
         "zodiacs": [
             "鼠",
@@ -827,7 +827,7 @@
     {
         "issueNumber": "CBMACHK-2026-311",
         "shortIssueNumber": "311",
-        "drawTime": "2026-11-07T21:30:00:00",
+        "drawTime": "2026-11-07T21:30:00",
         "numbers": "32,40,49,14,19,16,34",
         "zodiacs": [
             "猪",
@@ -842,7 +842,7 @@
     {
         "issueNumber": "CBMACHK-2026-310",
         "shortIssueNumber": "310",
-        "drawTime": "2026-11-06T21:30:00:00",
+        "drawTime": "2026-11-06T21:30:00",
         "numbers": "37,11,34,02,40,44,46",
         "zodiacs": [
             "马",
@@ -857,7 +857,7 @@
     {
         "issueNumber": "CBMACHK-2026-309",
         "shortIssueNumber": "309",
-        "drawTime": "2026-11-05T21:30:00:00",
+        "drawTime": "2026-11-05T21:30:00",
         "numbers": "34,39,18,46,04,38,13",
         "zodiacs": [
             "鸡",
@@ -872,7 +872,7 @@
     {
         "issueNumber": "CBMACHK-2026-308",
         "shortIssueNumber": "308",
-        "drawTime": "2026-11-04T21:30:00:00",
+        "drawTime": "2026-11-04T21:30:00",
         "numbers": "25,16,28,08,06,40,46",
         "zodiacs": [
             "马",
@@ -887,7 +887,7 @@
     {
         "issueNumber": "CBMACHK-2026-307",
         "shortIssueNumber": "307",
-        "drawTime": "2026-11-03T21:30:00:00",
+        "drawTime": "2026-11-03T21:30:00",
         "numbers": "48,38,49,09,13,03,42",
         "zodiacs": [
             "羊",
@@ -902,7 +902,7 @@
     {
         "issueNumber": "CBMACHK-2026-306",
         "shortIssueNumber": "306",
-        "drawTime": "2026-11-02T21:30:00:00",
+        "drawTime": "2026-11-02T21:30:00",
         "numbers": "39,13,28,09,14,32,15",
         "zodiacs": [
             "龙",
@@ -917,7 +917,7 @@
     {
         "issueNumber": "CBMACHK-2026-305",
         "shortIssueNumber": "305",
-        "drawTime": "2026-11-01T21:30:00:00",
+        "drawTime": "2026-11-01T21:30:00",
         "numbers": "31,49,29,44,18,40,26",
         "zodiacs": [
             "鼠",
@@ -932,7 +932,7 @@
     {
         "issueNumber": "CBMACHK-2026-304",
         "shortIssueNumber": "304",
-        "drawTime": "2026-10-31T21:30:00:00",
+        "drawTime": "2026-10-31T21:30:00",
         "numbers": "23,24,10,43,13,36,21",
         "zodiacs": [
             "猴",
@@ -947,7 +947,7 @@
     {
         "issueNumber": "CBMACHK-2026-303",
         "shortIssueNumber": "303",
-        "drawTime": "2026-10-30T21:30:00:00",
+        "drawTime": "2026-10-30T21:30:00",
         "numbers": "08,28,40,03,38,49,17",
         "zodiacs": [
             "猪",
@@ -962,7 +962,7 @@
     {
         "issueNumber": "CBMACHK-2026-302",
         "shortIssueNumber": "302",
-        "drawTime": "2026-10-29T21:30:00:00",
+        "drawTime": "2026-10-29T21:30:00",
         "numbers": "10,02,14,13,11,12,45",
         "zodiacs": [
             "鸡",
@@ -977,7 +977,7 @@
     {
         "issueNumber": "CBMACHK-2026-301",
         "shortIssueNumber": "301",
-        "drawTime": "2026-10-28T21:30:00:00",
+        "drawTime": "2026-10-28T21:30:00",
         "numbers": "27,41,23,11,02,43,17",
         "zodiacs": [
             "龙",
@@ -992,7 +992,7 @@
     {
         "issueNumber": "CBMACHK-2026-300",
         "shortIssueNumber": "300",
-        "drawTime": "2026-10-27T21:30:00:00",
+        "drawTime": "2026-10-27T21:30:00",
         "numbers": "01,29,23,17,18,42,38",
         "zodiacs": [
             "马",
@@ -1007,7 +1007,7 @@
     {
         "issueNumber": "CBMACHK-2026-299",
         "shortIssueNumber": "299",
-        "drawTime": "2026-10-26T21:30:00:00",
+        "drawTime": "2026-10-26T21:30:00",
         "numbers": "12,19,28,32,05,42,23",
         "zodiacs": [
             "羊",
@@ -1022,7 +1022,7 @@
     {
         "issueNumber": "CBMACHK-2026-298",
         "shortIssueNumber": "298",
-        "drawTime": "2026-10-25T21:30:00:00",
+        "drawTime": "2026-10-25T21:30:00",
         "numbers": "31,36,40,34,37,43,08",
         "zodiacs": [
             "鼠",
@@ -1037,7 +1037,7 @@
     {
         "issueNumber": "CBMACHK-2026-297",
         "shortIssueNumber": "297",
-        "drawTime": "2026-10-24T21:30:00:00",
+        "drawTime": "2026-10-24T21:30:00",
         "numbers": "27,40,25,26,33,09,13",
         "zodiacs": [
             "龙",
@@ -1052,7 +1052,7 @@
     {
         "issueNumber": "CBMACHK-2026-296",
         "shortIssueNumber": "296",
-        "drawTime": "2026-10-23T21:30:00:00",
+        "drawTime": "2026-10-23T21:30:00",
         "numbers": "14,43,26,45,03,31,23",
         "zodiacs": [
             "蛇",
@@ -1067,7 +1067,7 @@
     {
         "issueNumber": "CBMACHK-2026-295",
         "shortIssueNumber": "295",
-        "drawTime": "2026-10-22T21:30:00:00",
+        "drawTime": "2026-10-22T21:30:00",
         "numbers": "22,28,33,17,13,47,25",
         "zodiacs": [
             "鸡",
@@ -1082,7 +1082,7 @@
     {
         "issueNumber": "CBMACHK-2026-294",
         "shortIssueNumber": "294",
-        "drawTime": "2026-10-21T21:30:00:00",
+        "drawTime": "2026-10-21T21:30:00",
         "numbers": "29,43,10,02,34,27,28",
         "zodiacs": [
             "虎",
@@ -1097,7 +1097,7 @@
     {
         "issueNumber": "CBMACHK-2026-293",
         "shortIssueNumber": "293",
-        "drawTime": "2026-10-20T21:30:00:00",
+        "drawTime": "2026-10-20T21:30:00",
         "numbers": "38,10,48,49,13,09,05",
         "zodiacs": [
             "蛇",
@@ -1112,7 +1112,7 @@
     {
         "issueNumber": "CBMACHK-2026-292",
         "shortIssueNumber": "292",
-        "drawTime": "2026-10-19T21:30:00:00",
+        "drawTime": "2026-10-19T21:30:00",
         "numbers": "39,10,18,23,16,04,36",
         "zodiacs": [
             "龙",
@@ -1127,7 +1127,7 @@
     {
         "issueNumber": "CBMACHK-2026-291",
         "shortIssueNumber": "291",
-        "drawTime": "2026-10-18T21:30:00:00",
+        "drawTime": "2026-10-18T21:30:00",
         "numbers": "32,10,41,38,22,02,17",
         "zodiacs": [
             "猪",
@@ -1142,7 +1142,7 @@
     {
         "issueNumber": "CBMACHK-2026-290",
         "shortIssueNumber": "290",
-        "drawTime": "2026-10-17T21:30:00:00",
+        "drawTime": "2026-10-17T21:30:00",
         "numbers": "08,09,17,15,07,02,40",
         "zodiacs": [
             "猪",
@@ -1157,7 +1157,7 @@
     {
         "issueNumber": "CBMACHK-2026-289",
         "shortIssueNumber": "289",
-        "drawTime": "2026-10-16T21:30:00:00",
+        "drawTime": "2026-10-16T21:30:00",
         "numbers": "12,29,19,28,47,34,38",
         "zodiacs": [
             "羊",
@@ -1172,7 +1172,7 @@
     {
         "issueNumber": "CBMACHK-2026-288",
         "shortIssueNumber": "288",
-        "drawTime": "2026-10-15T21:30:00:00",
+        "drawTime": "2026-10-15T21:30:00",
         "numbers": "14,48,05,17,46,21,25",
         "zodiacs": [
             "蛇",
@@ -1187,7 +1187,7 @@
     {
         "issueNumber": "CBMACHK-2026-287",
         "shortIssueNumber": "287",
-        "drawTime": "2026-10-14T21:30:00:00",
+        "drawTime": "2026-10-14T21:30:00",
         "numbers": "19,47,38,35,06,17,08",
         "zodiacs": [
             "鼠",
@@ -1202,7 +1202,7 @@
     {
         "issueNumber": "CBMACHK-2026-286",
         "shortIssueNumber": "286",
-        "drawTime": "2026-10-13T21:30:00:00",
+        "drawTime": "2026-10-13T21:30:00",
         "numbers": "37,49,28,08,29,01,24",
         "zodiacs": [
             "马",
@@ -1217,7 +1217,7 @@
     {
         "issueNumber": "CBMACHK-2026-285",
         "shortIssueNumber": "285",
-        "drawTime": "2026-10-12T21:30:00:00",
+        "drawTime": "2026-10-12T21:30:00",
         "numbers": "46,45,43,39,20,40,19",
         "zodiacs": [
             "鸡",
@@ -1232,7 +1232,7 @@
     {
         "issueNumber": "CBMACHK-2026-284",
         "shortIssueNumber": "284",
-        "drawTime": "2026-10-11T21:30:00:00",
+        "drawTime": "2026-10-11T21:30:00",
         "numbers": "04,35,22,48,03,18,32",
         "zodiacs": [
             "兔",
@@ -1247,7 +1247,7 @@
     {
         "issueNumber": "CBMACHK-2026-283",
         "shortIssueNumber": "283",
-        "drawTime": "2026-10-10T21:30:00:00",
+        "drawTime": "2026-10-10T21:30:00",
         "numbers": "35,08,15,06,21,01,18",
         "zodiacs": [
             "猴",
@@ -1262,7 +1262,7 @@
     {
         "issueNumber": "CBMACHK-2026-282",
         "shortIssueNumber": "282",
-        "drawTime": "2026-10-09T21:30:00:00",
+        "drawTime": "2026-10-09T21:30:00",
         "numbers": "44,03,37,46,29,20,23",
         "zodiacs": [
             "猪",
@@ -1277,7 +1277,7 @@
     {
         "issueNumber": "CBMACHK-2026-281",
         "shortIssueNumber": "281",
-        "drawTime": "2026-10-08T21:30:00:00",
+        "drawTime": "2026-10-08T21:30:00",
         "numbers": "22,19,21,32,48,38,10",
         "zodiacs": [
             "鸡",
@@ -1292,7 +1292,7 @@
     {
         "issueNumber": "CBMACHK-2026-280",
         "shortIssueNumber": "280",
-        "drawTime": "2026-10-07T21:30:00:00",
+        "drawTime": "2026-10-07T21:30:00",
         "numbers": "01,26,28,29,03,05,15",
         "zodiacs": [
             "马",
@@ -1307,7 +1307,7 @@
     {
         "issueNumber": "CBMACHK-2026-279",
         "shortIssueNumber": "279",
-        "drawTime": "2026-10-06T21:30:00:00",
+        "drawTime": "2026-10-06T21:30:00",
         "numbers": "29,32,47,38,06,26,10",
         "zodiacs": [
             "虎",
@@ -1322,7 +1322,7 @@
     {
         "issueNumber": "CBMACHK-2026-278",
         "shortIssueNumber": "278",
-        "drawTime": "2026-10-05T21:30:00:00",
+        "drawTime": "2026-10-05T21:30:00",
         "numbers": "06,40,24,29,44,01,02",
         "zodiacs": [
             "牛",
@@ -1337,7 +1337,7 @@
     {
         "issueNumber": "CBMACHK-2026-277",
         "shortIssueNumber": "277",
-        "drawTime": "2026-10-04T21:30:00:00",
+        "drawTime": "2026-10-04T21:30:00",
         "numbers": "41,23,14,31,13,32,11",
         "zodiacs": [
             "虎",
@@ -1352,7 +1352,7 @@
     {
         "issueNumber": "CBMACHK-2026-276",
         "shortIssueNumber": "276",
-        "drawTime": "2026-10-03T21:30:00:00",
+        "drawTime": "2026-10-03T21:30:00",
         "numbers": "02,21,17,40,11,24,14",
         "zodiacs": [
             "蛇",
@@ -1367,7 +1367,7 @@
     {
         "issueNumber": "CBMACHK-2026-275",
         "shortIssueNumber": "275",
-        "drawTime": "2026-10-02T21:30:00:00",
+        "drawTime": "2026-10-02T21:30:00",
         "numbers": "42,49,04,47,14,43,17",
         "zodiacs": [
             "牛",
@@ -1382,7 +1382,7 @@
     {
         "issueNumber": "CBMACHK-2026-274",
         "shortIssueNumber": "274",
-        "drawTime": "2026-10-01T21:30:00:00",
+        "drawTime": "2026-10-01T21:30:00",
         "numbers": "12,16,32,05,39,36,33",
         "zodiacs": [
             "羊",
@@ -1397,7 +1397,7 @@
     {
         "issueNumber": "CBMACHK-2026-273",
         "shortIssueNumber": "273",
-        "drawTime": "2026-09-30T21:30:00:00",
+        "drawTime": "2026-09-30T21:30:00",
         "numbers": "30,03,25,28,06,17,05",
         "zodiacs": [
             "牛",
@@ -1412,7 +1412,7 @@
     {
         "issueNumber": "CBMACHK-2026-272",
         "shortIssueNumber": "272",
-        "drawTime": "2026-09-29T21:30:00:00",
+        "drawTime": "2026-09-29T21:30:00",
         "numbers": "43,15,04,06,32,36,02",
         "zodiacs": [
             "鼠",
@@ -1427,7 +1427,7 @@
     {
         "issueNumber": "CBMACHK-2026-271",
         "shortIssueNumber": "271",
-        "drawTime": "2026-09-28T21:30:00:00",
+        "drawTime": "2026-09-28T21:30:00",
         "numbers": "25,02,05,22,20,31,35",
         "zodiacs": [
             "马",
@@ -1442,7 +1442,7 @@
     {
         "issueNumber": "CBMACHK-2026-270",
         "shortIssueNumber": "270",
-        "drawTime": "2026-09-27T21:30:00:00",
+        "drawTime": "2026-09-27T21:30:00",
         "numbers": "39,34,20,24,17,06,19",
         "zodiacs": [
             "龙",
@@ -1457,7 +1457,7 @@
     {
         "issueNumber": "CBMACHK-2026-269",
         "shortIssueNumber": "269",
-        "drawTime": "2026-09-26T21:30:00:00",
+        "drawTime": "2026-09-26T21:30:00",
         "numbers": "19,40,36,05,38,16,22",
         "zodiacs": [
             "鼠",
@@ -1472,7 +1472,7 @@
     {
         "issueNumber": "CBMACHK-2026-268",
         "shortIssueNumber": "268",
-        "drawTime": "2026-09-25T21:30:00:00",
+        "drawTime": "2026-09-25T21:30:00",
         "numbers": "48,34,11,21,19,36,40",
         "zodiacs": [
             "羊",
@@ -1487,7 +1487,7 @@
     {
         "issueNumber": "CBMACHK-2026-267",
         "shortIssueNumber": "267",
-        "drawTime": "2026-09-24T21:30:00:00",
+        "drawTime": "2026-09-24T21:30:00",
         "numbers": "16,20,25,22,09,41,40",
         "zodiacs": [
             "兔",
@@ -1502,7 +1502,7 @@
     {
         "issueNumber": "CBMACHK-2026-266",
         "shortIssueNumber": "266",
-        "drawTime": "2026-09-23T21:30:00:00",
+        "drawTime": "2026-09-23T21:30:00",
         "numbers": "38,42,37,29,45,18,08",
         "zodiacs": [
             "蛇",
@@ -1517,7 +1517,7 @@
     {
         "issueNumber": "CBMACHK-2026-265",
         "shortIssueNumber": "265",
-        "drawTime": "2026-09-22T21:30:00:00",
+        "drawTime": "2026-09-22T21:30:00",
         "numbers": "05,46,40,23,26,44,49",
         "zodiacs": [
             "虎",
@@ -1532,7 +1532,7 @@
     {
         "issueNumber": "CBMACHK-2026-264",
         "shortIssueNumber": "264",
-        "drawTime": "2026-09-21T21:30:00:00",
+        "drawTime": "2026-09-21T21:30:00",
         "numbers": "10,06,08,31,22,24,21",
         "zodiacs": [
             "鸡",
@@ -1547,7 +1547,7 @@
     {
         "issueNumber": "CBMACHK-2026-263",
         "shortIssueNumber": "263",
-        "drawTime": "2026-09-20T21:30:00:00",
+        "drawTime": "2026-09-20T21:30:00",
         "numbers": "44,28,03,02,24,13,09",
         "zodiacs": [
             "猪",
@@ -1562,7 +1562,7 @@
     {
         "issueNumber": "CBMACHK-2026-262",
         "shortIssueNumber": "262",
-        "drawTime": "2026-09-19T21:30:00:00",
+        "drawTime": "2026-09-19T21:30:00",
         "numbers": "38,22,33,47,36,07,30",
         "zodiacs": [
             "蛇",
@@ -1577,7 +1577,7 @@
     {
         "issueNumber": "CBMACHK-2026-261",
         "shortIssueNumber": "261",
-        "drawTime": "2026-09-18T21:30:00:00",
+        "drawTime": "2026-09-18T21:30:00",
         "numbers": "06,25,43,46,29,47,24",
         "zodiacs": [
             "牛",
@@ -1592,7 +1592,7 @@
     {
         "issueNumber": "CBMACHK-2026-260",
         "shortIssueNumber": "260",
-        "drawTime": "2026-09-17T21:30:00:00",
+        "drawTime": "2026-09-17T21:30:00",
         "numbers": "25,26,44,32,06,48,20",
         "zodiacs": [
             "马",
@@ -1607,7 +1607,7 @@
     {
         "issueNumber": "CBMACHK-2026-259",
         "shortIssueNumber": "259",
-        "drawTime": "2026-09-16T21:30:00:00",
+        "drawTime": "2026-09-16T21:30:00",
         "numbers": "43,33,49,36,19,30,22",
         "zodiacs": [
             "鼠",
@@ -1622,7 +1622,7 @@
     {
         "issueNumber": "CBMACHK-2026-258",
         "shortIssueNumber": "258",
-        "drawTime": "2026-09-15T21:30:00:00",
+        "drawTime": "2026-09-15T21:30:00",
         "numbers": "03,23,21,35,05,19,46",
         "zodiacs": [
             "龙",
@@ -1637,7 +1637,7 @@
     {
         "issueNumber": "CBMACHK-2026-257",
         "shortIssueNumber": "257",
-        "drawTime": "2026-09-14T21:30:00:00",
+        "drawTime": "2026-09-14T21:30:00",
         "numbers": "08,46,47,39,27,45,07",
         "zodiacs": [
             "猪",
@@ -1652,7 +1652,7 @@
     {
         "issueNumber": "CBMACHK-2026-256",
         "shortIssueNumber": "256",
-        "drawTime": "2026-09-13T21:30:00:00",
+        "drawTime": "2026-09-13T21:30:00",
         "numbers": "40,15,09,37,07,03,01",
         "zodiacs": [
             "兔",
@@ -1667,7 +1667,7 @@
     {
         "issueNumber": "CBMACHK-2026-255",
         "shortIssueNumber": "255",
-        "drawTime": "2026-09-12T21:30:00:00",
+        "drawTime": "2026-09-12T21:30:00",
         "numbers": "36,22,06,47,39,11,44",
         "zodiacs": [
             "羊",
@@ -1682,7 +1682,7 @@
     {
         "issueNumber": "CBMACHK-2026-254",
         "shortIssueNumber": "254",
-        "drawTime": "2026-09-11T21:30:00:00",
+        "drawTime": "2026-09-11T21:30:00",
         "numbers": "26,44,35,06,16,10,02",
         "zodiacs": [
             "蛇",
@@ -1697,7 +1697,7 @@
     {
         "issueNumber": "CBMACHK-2026-253",
         "shortIssueNumber": "253",
-        "drawTime": "2026-09-10T21:30:00:00",
+        "drawTime": "2026-09-10T21:30:00",
         "numbers": "05,35,15,28,13,49,16",
         "zodiacs": [
             "虎",
@@ -1712,7 +1712,7 @@
     {
         "issueNumber": "CBMACHK-2026-252",
         "shortIssueNumber": "252",
-        "drawTime": "2026-09-09T21:30:00:00",
+        "drawTime": "2026-09-09T21:30:00",
         "numbers": "33,41,43,13,06,48,22",
         "zodiacs": [
             "狗",
@@ -1727,7 +1727,7 @@
     {
         "issueNumber": "CBMACHK-2026-251",
         "shortIssueNumber": "251",
-        "drawTime": "2026-09-08T21:30:00:00",
+        "drawTime": "2026-09-08T21:30:00",
         "numbers": "09,06,11,25,08,45,30",
         "zodiacs": [
             "狗",
@@ -1742,7 +1742,7 @@
     {
         "issueNumber": "CBMACHK-2026-250",
         "shortIssueNumber": "250",
-        "drawTime": "2026-09-07T21:30:00:00",
+        "drawTime": "2026-09-07T21:30:00",
         "numbers": "10,06,39,47,37,17,14",
         "zodiacs": [
             "鸡",
@@ -1757,7 +1757,7 @@
     {
         "issueNumber": "CBMACHK-2026-249",
         "shortIssueNumber": "249",
-        "drawTime": "2026-09-06T21:30:00:00",
+        "drawTime": "2026-09-06T21:30:00",
         "numbers": "41,22,13,36,26,29,23",
         "zodiacs": [
             "虎",
@@ -1772,7 +1772,7 @@
     {
         "issueNumber": "CBMACHK-2026-248",
         "shortIssueNumber": "248",
-        "drawTime": "2026-09-05T21:30:00:00",
+        "drawTime": "2026-09-05T21:30:00",
         "numbers": "43,26,49,39,14,27,20",
         "zodiacs": [
             "鼠",
@@ -1787,7 +1787,7 @@
     {
         "issueNumber": "CBMACHK-2026-247",
         "shortIssueNumber": "247",
-        "drawTime": "2026-09-04T21:30:00:00",
+        "drawTime": "2026-09-04T21:30:00",
         "numbers": "03,09,43,29,46,04,40",
         "zodiacs": [
             "龙",
