@@ -1,6 +1,6 @@
 {
   "_schema": "甲乙分析 授权会员数据 v1",
-  "_updatedAtUtc": "2027-01-01T10:56:00.2852837Z",
+  "_updatedAtUtc": "2027-01-01T13:23:38.6784457Z",
   "members": {
     "E2DCFBF5F9157C5365CCC9126F225DD43A5623EAFEC48C2D55175A7EEF4B10A5": {
       "machineCode": "E2DCFBF5F9157C5365CCC9126F225DD43A5623EAFEC48C2D55175A7EEF4B10A5",
@@ -45,6 +45,28 @@
       "updatedBy": "ModernRegCodeGenerator",
       "source": "ModernRegCodeGenerator",
       "proof": ""
+    },
+    "STOCK-003663-9E7FDB-B2BB56-3F281E-A8D5F6-34838F": {
+      "machineCode": "STOCK-003663-9E7FDB-B2BB56-3F281E-A8D5F6-34838F",
+      "licenseId": "cbfc1d6f-c0a0-4650-a20f-cc4076e06ea3",
+      "userName": "breeze",
+      "contact": "",
+      "licenseType": "Professional",
+      "permissions": 255,
+      "maxSessions": 3,
+      "maxMachines": 1,
+      "isPermanent": false,
+      "expirationDate": "2026-11-29T15:13:43.0329484+08:00",
+      "revoked": false,
+      "revokedReason": "",
+      "remark": "",
+      "appCode": "STOCK",
+      "registrationCode": "AEF07-4A657-30909-FCFE5-36FB4",
+      "signedLicense": "JYL2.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.OrQzG7JKQm0gK3ZUcyJe2hJEGnSQ8DD+2AyhrungKiI=",
+      "updatedAtUtc": "2027-01-01T13:23:36.5798156Z",
+      "updatedBy": "ModernRegCodeGenerator",
+      "source": "ModernRegCodeGenerator",
+      "proof": "JYM2.8IPr+PM4AqE0/lFI2iTsIFj2YD/HvM4MXv1r2zWEqnM="
     }
   }
 }
