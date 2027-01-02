@@ -1,9 +1,9 @@
 {
-    "version":  "7.7.1.4",
-    "downloadUrl":  "https://github.com/breeze209920/macau-lottery-config/releases/download/v7.7.1.4/JiaYiChartAnalysis-v7.7.1.4-setup.zip",
-    "releaseNotes":  "- [新增] 管理员私信弹窗：收到管理消息时在桌面弹出置顶通知窗（带提示音，20 秒自动关闭），重要通知不再只出现在日志面板。\n- [增强] 远程命令处理：弹窗类指令即时响应并完整记录日志，通道连接与命令轮询更稳定。\n- [维护] 发布包精简：不再附带旧版附属工具目录，升级脚本自动清理历史遗留目录。",
+    "version":  "7.7.1.5",
+    "downloadUrl":  "https://github.com/breeze209920/macau-lottery-config/releases/download/v7.7.1.5/JiaYiChartAnalysis-v7.7.1.5-setup.zip",
+    "releaseNotes":  "- [新增] 授权时长后新增「模块开通情况」：标题栏徽章、设置中心、注册激活、权限拦截、试用登记、启动兜底页与管理员对接弹窗统一展示 13 个模块的状态与使用范围，并提供「联系管理员开通和使用」入口。\n- [新增] 点击标题栏授权徽章可查看模块明细，支持复制管理员联系方式、完整授权信息与本机机器码，便于申请开通。\n- [改进] GIT 与注册机连接路径对齐：心跳仓库目标与凭据链统一，401/403 自动轮换；命令下发、回执消费、试用登记删除与豁免名单写入口径一致，回调结果与异常写入日志。\n- [改进] 侧栏徽标悬停提示覆盖未开通与试用中模块，标题栏徽章直接提示未开通/试用中模块数量。\n- [修复] 会员记录 moduleTrials 空值语义保真；吊销列表仅在吊销/恢复时同步；命令指纹去重在验签通过后生效；客户端回执队列设置上限与重试次数。",
     "forceUpdate":  false,
     "minimumVersion":  "7.6.0.0",
-    "checksum":  "4d7c143750fd929ba1f2ae5170cb3dcd0a639f139b4743638e67a93d65b08902",
-    "publishedAt":  "2027-01-01"
+    "checksum":  "eff53df26a27ba3447e60ba9a6df964d3fe6c3eadae981ae168067bef800a0d8",
+    "publishedAt":  "2027-01-03"
 }
